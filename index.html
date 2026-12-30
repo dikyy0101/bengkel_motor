@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garasi Mekanik Pro - Spesialis Matic, Injeksi & Bore Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#beranda" class="logo">
+                <i class="fa-solid fa-gauge-high"></i> GARASI<span>PRO</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#beranda">Beranda</a>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#layanan">Layanan & Harga</a>
+                <a href="#galeri">Galeri & Testimoni</a>
+                <a href="#kontak">Lokasi</a>
+                <a href="#booking" class="btn btn-primary btn-sm">Booking Servis</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="beranda">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge"><i class="fa-solid fa-check-circle"></i> Spesialis Motor Matic, Bebek, Injeksi & Bore Up</span>
+            <h1>Perawatan Motor <span>Terpercaya</span>, Performa Maksimal Setiap Hari</h1>
+            <p>Solusi servis ringan hingga turun mesin dengan mekanik berpengalaman, suku cadang 100% original, dan estimasi harga transparan di awal.</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary btn-lg">
+                    <i class="fa-solid fa-calendar-check"></i> Booking Servis Sekarang
+                </a>
+                <a href="https://wa.me/6285794541277?text=Halo%20Garasi%20Pro,%20saya%20mau%20konsultasi%20servis%20motor." target="_blank" class="btn btn-whatsapp btn-lg">
+                    <i class="fa-brands fa-whatsapp"></i> Hubungi via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about" id="tentang">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h4 class="section-subtitle">Tentang Kami</h4>
+                    <h2 class="section-title">Pengalaman Lebih dari <span>10 Tahun</span> Menangani Berbagai Motor</h2>
+                    <p>Kami hadir sebagai bengkel modern yang mengutamakan kejujuran, presisi, dan kenyamanan pengendara. Mulai dari perawatan harian motor matic & bebek, diagnosa injeksi komputerisasi, hingga upgrade performa mesin (bore up harian).</p>
+
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-box-open"></i></div>
+                            <div>
+                                <h4>Suku Cadang Asli</h4>
+                                <p>Jaminan sparepart 100% original & oli resmi berkualitas tinggi.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4>Garansi Servis 14 Hari</h4>
+                                <p>Setiap pengerjaan dilindungi garansi demi ketenangan berkendara Anda.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                            <div>
+                                <h4>Estimasi Harga di Awal</h4>
+                                <p>Tidak ada biaya tersembunyi. Kami konfirmasi harga sebelum eksekusi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=800&q=80" alt="Mekanik sedang menyervis motor">
+                    <div class="exp-badge">
+                        <h3>10+</h3>
+                        <span>Tahun Pengalaman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services" id="layanan">
+        <div class="container">
+            <div class="section-header text-center">
+                <h4 class="section-subtitle">Layanan Unggulan</h4>
+                <h2 class="section-title">Daftar Layanan & <span>Estimasi Harga</span></h2>
+                <p>Harga di bawah merupakan estimasi awal dan dapat menyesuaikan tipe motor serta kebutuhan penggantian suku cadang.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-oil-can"></i></div>
+                    <h3>Ganti Oli & Filter</h3>
+                    <p>Penggantian oli mesin & gardan original (MPX, Yamalube, Motul, Shell) serta pembersihan atau penggantian filter udara.</p>
+                    <div class="price-tag">Rp 55.000 - Rp 120.000</div>
+                    <a href="#booking" class="service-link" onclick="pilihLayanan('Ganti Oli & Filter')">Pilih Layanan <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Servis Rutin / Tune Up Injeksi</h3>
+                    <p>Pembersihan throttle body, reset ECU/injektor scanner, cek busi, tekanan ban, serta penyetelan rem standar.</p>
+                    <div class="price-tag">Rp 85.000 - Rp 150.000</div>
+                    <a href="#booking" class="service-link" onclick="pilihLayanan('Servis Rutin / Tune Up Injeksi')">Pilih Layanan <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3>Servis CVT (Motor Matic)</h3>
+                    <p>Pembersihan menyeluruh rumah roller, v-belt, kampas ganda, dan pemberian grease khusus anti-gredek.</p>
+                    <div class="price-tag">Rp 65.000 - Rp 110.000</div>
+                    <a href="#booking" class="service-link" onclick="pilihLayanan('Servis CVT (Motor Matic)')">Pilih Layanan <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-compact-disc"></i></div>
+                    <h3>Ganti Kampas Rem, Rantai & Gear</h3>
+                    <p>Pengecekan sistem pengereman cakram/tromol, penyetelan & pelumasan rantai, atau penggantian 1 set gear.</p>
+                    <div class="price-tag">Rp 45.000 - Rp 250.000</div>
+                    <a href="#booking" class="service-link" onclick="pilihLayanan('Ganti Kampas Rem, Rantai & Gear')">Pilih Layanan <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-car-battery"></i></div>
+                    <h3>Perbaikan Kelistrikan & Aki</h3>
+                    <p>Pengecekan tegangan aki/accu, spul, kiprok, instalasi lampu LED/biled, serta perbaikan kabel bodi.</p>
+                    <div class="price-tag">Rp 50.000 - Rp 300.000</div>
+                    <a href="#booking" class="service-link" onclick="pilihLayanan('Perbaikan Kelistrikan & Aki')">Pilih Layanan <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                    <h3>Turun Mesin / Overhaul & Bore Up</h3>
+                    <p>Perbaikan mesin ngebul, suara kasar, ganti seher/klep, hingga upgrade performa harian (bore up presisi).</p>
+                    <div class="price-tag">Mulai Rp 450.000</div>
+                    <a href="#booking" class="service-link" onclick="pilihLayanan('Turun Mesin / Overhaul')">Pilih Layanan <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section booking" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h4 class="section-subtitle">Booking Online</h4>
+                    <h2 class="section-title">Amankan Jadwal Servis <span>Tanpa Antre</span></h2>
+                    <p>Isi formulir di samping untuk reservasi jadwal. Data akan tersimpan di sistem bengkel dan Anda dapat mengonfirmasi ke WhatsApp admin.</p>
+                    <ul class="booking-benefits">
+                        <li><i class="fa-solid fa-circle-check"></i> Prioritas pengerjaan tepat waktu</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Gratis konsultasi keluhan motor</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Ruang tunggu nyaman + WiFi & Kopi</li>
+                    </ul>
+                </div>
+
+                <form action="simpan_booking.php" method="POST" id="bookingForm" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nama">Nama Pemilik *</label>
+                            <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="wa">Nomor WhatsApp *</label>
+                            <input type="tel" id="wa" name="wa" placeholder="Contoh: 081234567890" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="motor">Merk & Tipe Motor *</label>
+                            <input type="text" id="motor" name="motor" placeholder="Contoh: Honda Vario 160 / Yamaha NMAX" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="plat">Plat Nomor *</label>
+                            <input type="text" id="plat" name="plat" placeholder="Contoh: D 1234 ABC" required style="text-transform: uppercase;">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pilihanLayanan">Pilihan Layanan *</label>
+                        <select id="pilihanLayanan" name="layanan" required>
+                            <option value="">-- Pilih Layanan Utama --</option>
+                            <option value="Ganti Oli & Filter">Ganti Oli & Filter</option>
+                            <option value="Servis Rutin / Tune Up Injeksi">Servis Rutin / Tune Up Injeksi</option>
+                            <option value="Servis CVT (Motor Matic)">Servis CVT (Motor Matic)</option>
+                            <option value="Ganti Kampas Rem, Rantai & Gear">Ganti Kampas Rem, Rantai & Gear</option>
+                            <option value="Perbaikan Kelistrikan & Aki">Perbaikan Kelistrikan & Aki</option>
+                            <option value="Turun Mesin / Overhaul">Turun Mesin / Overhaul & Bore Up</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="keluhan">Keluhan / Catatan Tambahan</label>
+                        <textarea id="keluhan" name="keluhan" rows="3" placeholder="Ceritakan keluhan motor Anda (misal: gredek saat tarikan awal, rem bunyi)..."></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tanggal">Tanggal Kedatangan *</label>
+                            <input type="date" id="tanggal" name="tanggal" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="jam">Jam Kedatangan *</label>
+                            <input type="time" id="jam" name="jam" min="08:00" max="17:00" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block btn-lg">
+                        <i class="fa-solid fa-paper-plane"></i> Kirim & Simpan Booking
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section gallery" id="galeri">
+        <div class="container">
+            <div class="section-header text-center">
+                <h4 class="section-subtitle">Galeri & Ulasan</h4>
+                <h2 class="section-title">Hasil Pengerjaan & <span>Kata Pelanggan</span></h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" alt="Servis Mesin Motor">
+                    <div class="gallery-caption">Tune Up & Pengecekan Mesin</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=600&q=80" alt="Peralatan Bengkel Modern">
+                    <div class="gallery-caption">Peralatan Standar Profesional</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=600&q=80" alt="Motor Siap Touring">
+                    <div class="gallery-caption">Motor Selesai Servis & Siap Jalan</div>
+                </div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Gredek di Vario 160 langsung hilang total setelah servis CVT di sini. Mekaniknya ramah, dijelaskan juga bagian mana yang sudah aus."</p>
+                    <div class="testi-author">
+                        <strong>Rizky Pratama</strong>
+                        <span>Honda Vario 160</span>
+                    </div>
+                </div>
+
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Sangat terbantu dengan fitur booking online, datang tidak perlu antre lama. Harga transparan di awal, tidak ada biaya aneh-aneh."</p>
+                    <div class="testi-author">
+                        <strong>Andi Wijaya</strong>
+                        <span>Yamaha NMAX 155</span>
+                    </div>
+                </div>
+
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Langganan ganti oli dan tune up injeksi di sini. Motor jadi enteng lagi buat kerja harian. Tempat tunggunya juga bersih dan nyaman!"</p>
+                    <div class="testi-author">
+                        <strong>Dedi Kurniawan</strong>
+                        <span>Honda Beat ESP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="kontak">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <h4 class="section-subtitle">Hubungi Kami</h4>
+                    <h2 class="section-title">Kunjungi Bengkel <span>Kami</span></h2>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Alamat Lengkap</h4>
+                            <p>Jl.Sirnarasa kost.Pa Ginting RT03 RW21,Kel.Cibabat,Kec.Cimahi Utara,Kota Cimahi,Jawa Barat</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Sabtu: 08.00 - 17.30 WIB<br>Minggu: 09.00 - 15.00 WIB</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp & Telepon</h4>
+                            <p>0867-9454-1277</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d990.2791410900564!2d107.5532001!3d-6.8766354!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e4385341f073%3A0x60ce1c221cc451fe!2s4HF3%2B988%2C%20Jl.%20Nusantara%20VIII%2C%20Cibabat%2C%20Kec.%20Cimahi%20Utara%2C%20Kota%20Cimahi%2C%20Jawa%20Barat%2040513!5e0!3m2!1sen!2sid!4v1798603249100!5m2!1sen!2sid" 
+                    width="600" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 <strong>Garasi Mekanik Pro</strong>. Hak Cipta Dilindungi. &middot; <a href="login.php" style="color:var(--accent-orange);">Login Admin</a></p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6285794541277?text=Halo%20Garasi%20Pro,%20saya%20mau%20tanya%20servis%20motor." class="floating-wa" target="_blank" aria-label="Chat WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

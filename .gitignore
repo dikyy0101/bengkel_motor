@@ -1,0 +1,14 @@
+# Log & file sistem
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Konfigurasi lokal / rahasia
+config.local.php
+.env
+
+# Backup & file sementara
+*.bak
+*.tmp
+*.sql.bak
